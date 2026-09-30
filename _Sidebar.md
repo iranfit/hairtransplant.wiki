@@ -159,5 +159,4 @@
 - [سیاست بازبینی پزشکی](Medical-review-policy)
 - [لاگ بروزرسانی](Update-log)
 
-
 </div>
