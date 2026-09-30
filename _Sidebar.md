@@ -1,3 +1,5 @@
+<div dir="rtl" align="right">
+
 ## دانشنامه کاشت مو (IranFit)
 
 - [🏠 خانه](Home)
@@ -156,3 +158,5 @@
 - [سیاست انتشار محتوا](Editorial-policy)
 - [سیاست بازبینی پزشکی](Medical-review-policy)
 - [لاگ بروزرسانی](Update-log)
+
+</div>
