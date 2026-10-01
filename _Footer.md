@@ -1,6 +1,6 @@
-<div dir="rtl" align="right">
+<div dir="rtl" align="center">
 
-<p align="right">
+<p align="center">
   <img src="images/iranfit-hair-transplant-clinic-logo.webp" alt="کلینیک ایران فیت" width="180">
 </p>
 
