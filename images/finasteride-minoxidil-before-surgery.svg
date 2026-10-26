@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+<title id="title">هماهنگی فیناستراید و ماینوکسیدیل پیش از کاشت</title>
+<desc id="desc">نام و شکل دارو را ثبت کنید، سابقه مصرف و عوارض را گزارش کنید و برنامه مکتوب بگیرید. محلول و قرص ماینوکسیدیل دستور یکسانی ندارند. این نمودار نسخه دارویی نیست.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#35816f"/></marker></defs>
+<rect width="1200" height="880" rx="28" fill="#f2f7f5"/>
+<g font-family="DejaVu Sans, Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl" fill="#193c36">
+<text x="600" y="73" font-size="35" font-weight="bold">داروهای مو پیش از کاشت</text>
+<text x="600" y="123" font-size="25">فیناستراید و ماینوکسیدیل</text>
+<rect x="120" y="170" width="960" height="135" rx="20" fill="white" stroke="#b4d2c7" stroke-width="2"/>
+<text x="600" y="220" font-size="29" font-weight="bold">۱. نام و شکل دارو را ثبت کنید</text>
+<text x="600" y="268" font-size="24">خوراکی یا موضعی؟ تک‌دارویی یا ترکیبی؟</text>
+<path d="M600 312 V350" stroke="#35816f" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="120" y="366" width="960" height="135" rx="20" fill="white" stroke="#b4d2c7" stroke-width="2"/>
+<text x="600" y="416" font-size="29" font-weight="bold">۲. سابقه مصرف را توضیح دهید</text>
+<text x="600" y="464" font-size="24">مقدار، علت مصرف، عوارض و تغییرهای اخیر</text>
+<path d="M600 508 V546" stroke="#35816f" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="120" y="562" width="960" height="135" rx="20" fill="#dbeee5"/>
+<text x="600" y="612" font-size="29" font-weight="bold">۳. برنامه مکتوب بگیرید</text>
+<text x="600" y="660" font-size="24">ادامه یا تغییر مصرف، آخرین نوبت و شروع مجدد</text>
+<text x="600" y="761" font-size="25" font-weight="bold" fill="#795324">محلول و قرص ماینوکسیدیل دستور یکسانی ندارند.</text>
+<text x="600" y="811" font-size="23">این نمودار نسخه قطع یا ادامه دارو نیست.</text>
+<text x="600" y="855" font-size="18" fill="#61766f">دانشنامه کاشت مو ایران‌فیت</text>
+</g>
+</svg>
