@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" role="img" aria-labelledby="title desc">
+<title id="title">مسیر بررسی پزشکی پیش از کاشت مو</title>
+<desc id="desc">شرح حال و معاینه، انتخاب بررسی هدفمند در صورت نیاز، تفسیر نتایج و ثبت برنامه توسط پزشک؛ نتیجه طبیعی آزمایش تضمین ایمنی یا نتیجه کاشت نیست.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#398778"/></marker></defs>
+<rect width="1200" height="940" rx="28" fill="#f3f7f6"/>
+<g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl" fill="#193c36">
+<text x="600" y="75" font-size="36" font-weight="bold">بررسی پزشکی پیش از کاشت مو</text>
+<text x="600" y="120" font-size="23" fill="#526c66">هر بررسی باید به یک پرسش مشخص پاسخ دهد</text>
+<rect x="180" y="160" width="840" height="125" rx="20" fill="#fff" stroke="#adcfc5" stroke-width="2"/>
+<text x="600" y="207" font-size="29" font-weight="bold">۱. شرح حال و معاینه</text>
+<text x="600" y="251" font-size="23">علت ریزش، پوست سر، بانک مو، بیماری‌ها و داروها</text>
+<path d="M600 291 V329" stroke="#398778" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="180" y="345" width="840" height="125" rx="20" fill="#fff" stroke="#adcfc5" stroke-width="2"/>
+<text x="600" y="392" font-size="29" font-weight="bold">۲. بررسی هدفمند، در صورت نیاز</text>
+<text x="600" y="436" font-size="23">انتخاب آزمایش یا مشاوره متناسب با شرایط فرد و عمل</text>
+<path d="M600 476 V514" stroke="#398778" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="180" y="530" width="840" height="125" rx="20" fill="#fff" stroke="#adcfc5" stroke-width="2"/>
+<text x="600" y="577" font-size="29" font-weight="bold">۳. تفسیر نتیجه توسط پزشک</text>
+<text x="600" y="621" font-size="23">معنای نتیجه در کنار علائم، سابقه و داروهای مصرفی</text>
+<path d="M600 661 V699" stroke="#398778" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="180" y="715" width="840" height="105" rx="20" fill="#dceee6"/>
+<text x="600" y="757" font-size="29" font-weight="bold">۴. ثبت تصمیم و برنامه پیگیری</text>
+<text x="600" y="795" font-size="22">ادامه برنامه، بررسی تکمیلی یا بازنگری زمان عمل</text>
+<text x="600" y="879" font-size="23" fill="#70512c">آزمایش طبیعی، تضمین ایمنی یا نتیجه کاشت نیست.</text>
+<text x="600" y="918" font-size="17" fill="#526c66">دانشنامه کاشت مو ایران‌فیت · نمودار آموزشی</text>
+</g></svg>
